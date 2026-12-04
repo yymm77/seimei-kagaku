@@ -876,7 +876,7 @@ header h1 { letter-spacing: .12em; }
 <script src="vendor/tz-lookup.js"></script>
 <script src="houi_calc.js?v=20261020a"></script>
 <script src="kyusei_koyomi.js?v=20261022a"></script>
-<script src="hoi_ics.js?v=20261022a"></script>
+<script src="hoi_ics.js?v=20261204a"></script>
 <script>
 // ====================================================
 // 方位予定帖 — 予定は端末に保存、方位盤は解錠番号で開く
@@ -980,14 +980,15 @@ function occurrences(from, to) {
   const out = [];
   Object.values(items).forEach(item => {
     if (!item.date) return;
-    if (item.date >= from && item.date <= to) out.push(item);
+    const skip = item.skip || [];   // 繰り返しのうち、移したり外したりした回の日付
+    if (item.date >= from && item.date <= to && !skip.includes(item.date)) out.push(item);
     if (item.done) return;
     if (item.repeat === 'weekly') {
       let iso = item.date, i = 0;
       while (true) {
         iso = addDays(iso, 7); i++;
         if (iso > to || i > 600) break;
-        if (iso >= from) out.push({ ...item, id: item.id + '_w' + i, _virtual: true, date: iso });
+        if (iso >= from && !skip.includes(iso)) out.push({ ...item, id: item.id + '_w' + i, _virtual: true, date: iso });
       }
     }
     if (item.repeat === 'monthly') {
@@ -998,7 +999,7 @@ function occurrences(from, to) {
         d.setDate(Math.min(base.getDate(), last));
         const iso = toISO(d);
         if (iso > to) break;
-        if (iso >= from) out.push({ ...item, id: item.id + '_m' + i, _virtual: true, date: iso });
+        if (iso >= from && !skip.includes(iso)) out.push({ ...item, id: item.id + '_m' + i, _virtual: true, date: iso });
       }
     }
   });
@@ -1224,7 +1225,7 @@ function renderMonth() {
     const kd = d.getMonth() === curM ? kasaDirs(dInfo, bsM) : [];
     const cls = ['cal-day', d.getMonth() !== curM ? 'other' : '', iso === today ? 'is-today' : '', iso === selDate ? 'is-sel' : '', luckClass(iso, dInfo, bsM), kd.length ? 'kasa' : ''].join(' ');
     const numCls = hol ? 'hol' : wd === 0 ? 'sun' : wd === 6 ? 'sat' : '';
-    const shown = list.slice(0, 3).map(x => `<div class="chip ${x.done?'done':''}" data-item="${esc(x._virtual ? x.id.replace(/_[wm]\d+$/, '') : x.id)}" title="ドラッグで別の日へ移動・右クリックで完了／削除">${x.time ? `<span class="chip-t">${x.time}</span>` : ''}${ue(x.title||'')}</div>`).join('');
+    const shown = list.slice(0, 3).map(x => `<div class="chip ${x.done?'done':''}" data-item="${esc(x._virtual ? x.id.replace(/_[wm]\d+$/, '') : x.id)}" title="ドラッグで別の日へ移動（繰り返しの予定は、この回だけか全体かを選べます）・右クリックで完了／削除">${x.time ? `<span class="chip-t">${x.time}</span>` : ''}${ue(x.title||'')}</div>`).join('');
     const more = list.length > 3 ? `<div class="chip-more">ほか${list.length-3}件</div>` : '';
     const lvNowM = luckLv(iso, dInfo, bsM);
     html += `<div role="button" tabindex="0" class="${cls}"${lvNowM ? splitStyle(dInfo, bsM, luckBan, lvNowM) : ''} data-date="${iso}" aria-label=""${d.getMonth()+1}月${d.getDate()}日（${WEEKDAYS[wd]}）${hol?' '+hol:''} 予定${list.length}件">
@@ -1507,9 +1508,7 @@ let drag = null, dragJustEnded = false;
       if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 6) return;
       const it = items[drag.id];
       if (!it) { drag = null; return; }
-      if (it.repeat === 'weekly' || it.repeat === 'monthly') {
-        toast('繰り返しの予定は、一覧の「編集」から日付を変えてください'); drag = null; return;
-      }
+      drag.rep = it.repeat === 'weekly' || it.repeat === 'monthly';
       drag.on = true; hbHide(); cal.classList.add('dragging');
       drag.ghost = document.createElement('div'); drag.ghost.className = 'chip-ghost'; drag.ghost.textContent = (it.time ? it.time + ' ' : '') + (it.title || '');
       document.body.appendChild(drag.ghost);
@@ -1527,10 +1526,50 @@ let drag = null, dragJustEnded = false;
     dragJustEnded = true; setTimeout(() => { dragJustEnded = false; }, 0);
     if (cancel || !d.over) return;
     const to = d.over.dataset.date, snap = snapshotItem(d.id);
+    if (d.rep) { askRepeatMove(d.id, d.from, to, e.clientX, e.clientY); return; }
     updateItem(d.id, { date: to });
     const t = parseDate(to);
     toast(`「${snap.title || '予定'}」を${t.getMonth()+1}月${t.getDate()}日（${WEEKDAYS[t.getDay()]}）へ移しました`, () => restoreItem(snap));
   };
+  // 繰り返しの予定を落としたときの小さなメニュー
+  const mdw = iso => { const t = parseDate(iso); return `${t.getMonth()+1}月${t.getDate()}日（${WEEKDAYS[t.getDay()]}）`; };
+  function askRepeatMove(id, from, to, x, y) {
+    const it = items[id]; if (!it) return;
+    closeCtx(); hbHide();
+    const delta = Math.round((parseDate(to) - parseDate(from)) / 86400000);
+    const m = document.createElement('div'); m.className = 'ctx-menu'; m.id = 'ctx-menu'; m.setAttribute('role', 'menu');
+    m.innerHTML = `<div class="ctx-t">${it.title ? ue(it.title) : '予定'}（繰り返し）</div>
+      <button type="button" role="menuitem" data-rm="one">${mdw(from)}の回だけ ${mdw(to)}へ移す</button>
+      <button type="button" role="menuitem" data-rm="all">繰り返し全体を${Math.abs(delta)}日${delta > 0 ? '後' : '前'}へずらす</button>
+      <button type="button" role="menuitem" data-rm="no">やめる</button>`;
+    document.body.appendChild(m);
+    const w = m.offsetWidth || 240, h = m.offsetHeight || 130;
+    m.style.left = Math.max(8, Math.min(x, window.innerWidth - w - 8)) + 'px';
+    m.style.top = Math.max(8, Math.min(y, window.innerHeight - h - 8)) + 'px';
+    m.querySelector('[data-rm="one"]').focus();
+    m.addEventListener('click', ev => {
+      const a = ev.target.closest('[data-rm]'); if (!a) return;
+      closeCtx();
+      const snap = snapshotItem(id);
+      if (a.dataset.rm === 'one') {
+        // 繰り返しからこの回を外し、移した先に一回きりの予定を作る（同期先にも送る）
+        const nid = Date.now().toString(36) + Math.random().toString(36).slice(2,6);
+        const copy = { ...items[id] };
+        ['skip', 'gcalId', 'icsUid', 'src', 'cal'].forEach(k => delete copy[k]);
+        items[nid] = { ...copy, id: nid, date: to, repeat: 'none', done: false, createdAt: Date.now(), movedFrom: from };
+        items[id] = { ...items[id], skip: [...new Set([...(items[id].skip || []), from])].sort() };
+        saveItems(); pushItem(id); pushItem(nid); renderAll();
+        toast(`「${snap.title || '予定'}」の${mdw(from)}の回を${mdw(to)}へ移しました`, () => {
+          delete items[nid]; saveItems(); pushItem(nid); restoreItem(snap);
+        });
+      } else if (a.dataset.rm === 'all') {
+        const patch = { date: addDays(items[id].date, delta) };
+        if (items[id].skip) patch.skip = items[id].skip.map(x => addDays(x, delta));
+        updateItem(id, patch);
+        toast(`「${snap.title || '予定'}」の繰り返し全体を${Math.abs(delta)}日${delta > 0 ? '後' : '前'}へずらしました`, () => restoreItem(snap));
+      }
+    });
+  }
   window.addEventListener('pointerup', e => endDrag(e, false));
   window.addEventListener('pointercancel', e => endDrag(e, true));
   window.addEventListener('keydown', e => { if (e.key === 'Escape') { endDrag(e, true); closeCtx(); } });

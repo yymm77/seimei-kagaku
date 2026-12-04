@@ -346,6 +346,13 @@
     }
     return '';
   }
+  // 繰り返しのうち、移したり外したりした回（予定帖の skip）を EXDATE で書く
+  function exdatesOf(item, tz) {
+    const sk = (item.skip || []).filter(Boolean);
+    if (!sk.length) return [];
+    return item.time ? ['EXDATE:' + sk.map(d => utcStamp(d, item.time, tz)).join(',')]
+                     : ['EXDATE;VALUE=DATE:' + sk.map(compact).join(',')];
+  }
   function uidOf(item) { return item.icsUid && !/#/.test(item.icsUid) && !/^g:/.test(item.icsUid) ? item.icsUid : (item.id + '@hoi-yotei'); }
   function vevent(item, opt) {
     const tz = opt.tz || localTZ(), L = [];
@@ -365,6 +372,7 @@
     const desc = [item.memo, opt.note].filter(Boolean).join('\n\n');
     if (desc) L.push('DESCRIPTION:' + escText(desc));
     const rr = rruleOf(item); if (rr) L.push('RRULE:' + rr);
+    if (rr) exdatesOf(item, tz).forEach(l => L.push(l));
     L.push('END:VEVENT');
     return L;
   }
@@ -394,7 +402,7 @@
     if (item.place) x.location = item.place;
     const desc = [item.memo, opt && opt.note].filter(Boolean).join('\n\n');
     if (desc) x.description = desc;
-    const rr = rruleOf(item); if (rr) x.recurrenceData = ['RRULE:' + rr];
+    const rr = rruleOf(item); if (rr) x.recurrenceData = ['RRULE:' + rr, ...exdatesOf(item, (opt && opt.tz) || localTZ())];
     if (opt && opt.calendarId) x.calendarId = opt.calendarId;
     return x;
   }
