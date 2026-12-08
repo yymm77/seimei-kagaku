@@ -1642,6 +1642,8 @@ document.getElementById('lic-close').addEventListener('click', () => openPanel('
 document.getElementById('d-close').addEventListener('click', () => openPanel('dataPanel', false));
 document.getElementById('cal-close').addEventListener('click', () => openPanel('calPanel', false));
 document.getElementById('g-close').addEventListener('click', () => openPanel('geoPanel', false));
+// 外のページから「#lic」付きで来たら、購入・解錠の欄を開く
+if (location.hash === '#lic' && !PERSONAL) openPanel('lic', true);
 
 // ── 方位の設定 ─────────────────────────────────────
 function showWho() {
