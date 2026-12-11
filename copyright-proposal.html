@@ -514,6 +514,7 @@ hr.rule { border: none; border-top: 1px solid var(--border); margin: 2em 0; }
   <a href="#section4">量子時代へ</a>
   <a href="#section5">世界への発信</a>
   <a href="#section6">ロードマップ</a>
+  <a href="#section7">公開後の歩み</a>
   <a href="#demo">デモシステム</a>
 </nav>
 
@@ -646,14 +647,35 @@ hr.rule { border: none; border-top: 1px solid var(--border); margin: 2em 0; }
   <div class="sec-label">第四節</div>
   <h2>量子コンピュータ時代への備え</h2>
 
-  <p>現行のSHA-256ハッシュは、今日の計算機では解読に事実上無限の時間を要する。だが量子コンピュータの本格稼働が現実となる2030年代以降、この前提が崩れる可能性がある。</p>
+  <p>量子コンピュータは、今はまだ実用の暗号を破れる段階にない。だが着実に近づいており、<strong>破られてからでは遅い</strong>。各国はすでに、新しい暗号への移行に着手している。</p>
+
+  <p>備えるには、量子コンピュータによって何が危うくなり、何が残るのかを正確に分けておく必要がある。</p>
 
   <div class="quantum-box">
-    <h4>ポスト量子暗号への段階的移行</h4>
-    <p>米国国立標準技術研究所（NIST）は2024年、量子コンピュータに耐性を持つ暗号アルゴリズムの標準化を完了した。本システムの設計思想には、将来的なポスト量子暗号への移行計画を組み込む必要がある。具体的な技術仕様については、情報処理推進機構（IPA）・産業技術総合研究所との連携により策定することが望ましい。重要なのは今から設計思想に「移行可能性」を埋め込んでおくことだ。</p>
+    <h4>指紋（ハッシュ）は残る</h4>
+    <p>作品の指紋であるSHA-256ハッシュの強度は、量子計算による探索のもとで二乗根に下がる。だがこれは強度の低下であって、破綻ではない。指紋の長さ（ダイジェスト長）を伸ばせば回復する。「何が登録されたか」という識別は、量子時代にも保てる。</p>
   </div>
 
-  <div class="pullquote">量子コンピュータは脅威ではなく、好機でもある。<br>量子耐性チェーンを世界に先駆けて実装した国が、<br>次世代の知財標準を握る。<br>日本にその機会がある。</div>
+  <div class="quantum-box">
+    <h4>印（電子署名）は破られる</h4>
+    <p>一方、「誰が、いつ、その記録をしたか」を保証する電子署名は事情が違う。いま広く使われている署名方式（RSA・楕円曲線暗号）は、量子計算機によって緩やかに弱まるのではなく、<strong>全面的に破られうる</strong>。危うくなるのは識別ではなく、帰属である。将来、過去の日付の偽の記録が作られれば、「誰が先に創ったか」の証明そのものが揺らぐ。</p>
+  </div>
+
+  <h3>なぜ著作権では、とりわけ急ぐのか</h3>
+
+  <p>暗号で記録を固める仕組みの多くは、その固めが数年もてば足りる。金融の記録は早く運用上の意味を失い、多くの契約には期限がある。著作権にはそれがない。保護期間は著作者の死後七十年に及ぶ。今日、若い著作者が登録した作品は、<strong>二一五〇年を超えて</strong>検証を求められうる。知的財産の記録は、実際に使われている暗号の用途のうちで、検証期間が最も長い部類に属する。</p>
+
+  <div class="quantum-box">
+    <h4>四つの備え</h4>
+    <p><strong>①方式の名札</strong>──すべての記録に、使ったハッシュ方式と署名方式を明記する。暗黙の方式を認めない。<br>
+    <strong>②二重署名</strong>──移行期間中は、従来の署名と耐量子署名を併せて付けてよい。<br>
+    <strong>③付け直し（再アンカリング）</strong>──既存の記録を新しい方式で署名し直し、元の記録を参照して元の日時を保つ。この手続に登録者の操作を求めてはならない。登録者は、すでに世を去っているかもしれないからだ。<br>
+    <strong>④廃止の宣言</strong>──ある方式を新しい記録には使わせないが、過去の記録の検証には引き続き認める、という宣言を公表する仕組みを持つ。</p>
+  </div>
+
+  <p>米国国立標準技術研究所（NIST）は2024年8月、耐量子暗号の最初の標準（署名ではML-DSA〈FIPS 204〉、SLH-DSA〈FIPS 205〉）を公表した。UCAはその中の一つに固定せず、<strong>方式を取り替えられること</strong>を求める。具体的な選定と移行計画は、情報処理推進機構（IPA）・産業技術総合研究所との連携により策定することが望ましい。詳細は<a href="https://yymm77.github.io/seimei-kagaku/uca-technical-specification.html#ja" style="color:var(--teal);text-decoration:underline;">技術仕様</a>の第8章に記した。</p>
+
+  <div class="pullquote">量子コンピュータは脅威であると同時に、好機でもある。<br>七十年先まで確かめられる記録を世界に先駆けて設計した国が、<br>次世代の知財標準を握る。<br>日本にその機会がある。</div>
 </section>
 
 <!-- 第5節 -->
@@ -740,6 +762,53 @@ hr.rule { border: none; border-top: 1px solid var(--border); margin: 2em 0; }
 </section>
 
 <!-- デモ -->
+<!-- 第7節 -->
+<section class="section" id="section7">
+  <div class="sec-label">第七節</div>
+  <h2>公開後の歩み──何が変わったか</h2>
+
+  <div class="note">この頁の初版は2026年4月に公開した。その後、設計は大きく進んだ。初めて訪れた読者が古い姿のまま受け取らないよう、変わった点をここに記す。</div>
+
+  <h3>中心は、AIの学習へ移った</h3>
+  <p>上に記した初版の設計は、デジタルアーカイブと絶版作品を中心に据えていた。その後、問いはより鋭いものに絞られた。<strong>「この作品は、このモデルの学習に使われたか」</strong>である。この考えに基づく提言を、2026年8月、「開示から計測へ」と題して内閣府と文化庁に提出した。</p>
+  <p>学習データの透明性をめぐる議論は、「コーパスのどこまでを公開させるか」という一本の軸の上で行き詰まっている。この軸には釣り合う点がない。だが権利者が欲しいのはコーパスそのものではない。自分が持つ一つの作品についての答えである。それは閉じた問いであり、開示なしに答えられる。</p>
+
+  <h3>識別は、既存の国際標準に委ねた</h3>
+  <p>UCAは、もはや独自の識別子を定めない。2024年5月に公表された<strong>ISO 24138:2024（ISCC）</strong>は、完全一致の部分（Instance-Code）と知覚上の類似を保つ部分（Content-Code）を併せ持つ内容コードを定めている。後者は実務上欠かせない。収集の過程では画像が縮小され、音声が再符号化され、文章が整えられるため、完全一致だけでは体系的に取りこぼすからだ。UCAはこの標準と競うのではなく、これを実装する。</p>
+
+  <h3>実質的な寄与は、事業者の側にある</h3>
+  <p>既存のISCCの取り組みは、作品を<em>申告する側</em>を透明性ログで縛っている。だが作品を<em>取り込む側</em>を縛るものはない。UCAは、同じRFC 6962の構成を事業者に当てはめるコーパス・コミットメントの台帳を定めた。構造上の変更は一点、構成員の木を追記順ではなく<strong>整列</strong>させることである。これにより<strong>「含まれていない」ことの証明</strong>が可能になる。</p>
+  <p>この変更は見かけ以上に重要だ。これがなければ「存在」は証明できても「非存在」は証明できない。事業者が偽る金銭的な誘因を持つ、まさにその判定が野放しになる。</p>
+
+  <h3>答える者と、確かめる者を分ける（2026年12月追記）</h3>
+  <p>金銭的な圧力のもとでの自己申告は、透明性ではない。「含まれていない」と答える誘因を持つ事業者は、そう答えうる。そこで技術仕様の第5層（監査）では、事業者が学習の前にコーパス全体の木の根の値（ルート値）を公開し、事業者が返す照合の証明を、<strong>事業者とは別の第三者</strong>がこれと突き合わせて確かめる。RFC 6962のもとになった証明書の透明性の仕組みでも、台帳を書く者とは別に、監視者と監査者が台帳を確かめている。</p>
+  <p>答える者と確かめる者をつなげない。これは製品安全の第三者認証と同じ考え方であり、AIに仕事を任せる時代の一般原則でもある。量子計算をAIに任せている企業の現場でも、作業するAIの報告を、独立した確認役のAIが実行記録と照らし合わせる形が取られ始めている。この仕組みでも虚偽の「非存在」を不可能にはできない。だがそれは署名され、日時が刻まれ、否認できない記録として残る。<strong>不正を不可能にするのではなく、不正に永続的で帰属可能な記録を伴わせる</strong>──これが設計の目標である。</p>
+
+  <h3>量子への備えを書き改めた（2026年12月）</h3>
+  <p>第四節の初版は「量子コンピュータによってSHA-256の前提が崩れる可能性がある」と書いていた。より正確には、量子計算で危うくなるのは指紋（ハッシュ）ではなく、印（署名）である。技術仕様の第8章に合わせて、第四節を改めた。</p>
+
+  <h3>限界は、見つけられる前に明記した</h3>
+  <p>コミットメントが縛るのは主張であって、完全性ではない。事業者は、実際に学習に使ったものを除いたコーパスにコミットできてしまい、それを暗号的に見抜く手段はない。類似を保つコードは衝突しうるので、照合の証明が示すのは「<em>そのコードを持つ</em>構成員があった」ことであって、特定の作品があったことではない。また「含まれていない」ことの証明は両隣の値を示すため、繰り返し照会されれば一部を数え上げられてしまう。検証可能性を保ったままこれを隠せるかどうかは、まだ分からない。</p>
+
+  <div class="demo-banner">
+    <div class="demo-icon">📐</div>
+    <div class="demo-body">
+      <div class="demo-title">技術仕様（全文）</div>
+      <div class="demo-desc">「コーパスの透明性と利用の帰属」──五層の設計の全文。適合要件、耐量子への移行経路、未解決の問いを含む。英語・日本語で CC-BY のもと公開。</div>
+    </div>
+    <a href="https://yymm77.github.io/seimei-kagaku/uca-technical-specification.html#ja" class="demo-btn">技術仕様を読む →</a>
+  </div>
+
+  <div class="demo-banner">
+    <div class="demo-icon">📄</div>
+    <div class="demo-body">
+      <div class="demo-title">内閣府への提出文</div>
+      <div class="demo-desc">「開示から計測へ」。生成AIに関する原則の策定が進む2026年8月に提出した全文。</div>
+    </div>
+    <a href="https://yymm77.github.io/seimei-kagaku/uca-cabinet-proposal.html" class="demo-btn">提出文を読む →</a>
+  </div>
+</section>
+
 <section class="section" id="demo">
   <div class="sec-label">デモシステム</div>
   <h2>実際に動くプロトタイプを公開中</h2>
@@ -889,14 +958,35 @@ hr.rule { border: none; border-top: 1px solid var(--border); margin: 2em 0; }
 <div class="sec-label">Section 4</div>
 <h2>Preparing for the quantum era</h2>
 
-<p>SHA-256 would today take effectively infinite time to break. But once quantum computers enter genuine operation — from the 2030s onward — that premise may fall away.</p>
+<p>Quantum computers cannot yet break the cryptography in practical use. But they are moving steadily closer, and <strong>once it is broken, it is too late</strong>. Governments have already begun migrating to new cryptography.</p>
+
+<p>Preparing well means separating precisely what quantum computing endangers from what it leaves intact.</p>
 
 <div class="quantum-box">
-<h4>Staged migration to post-quantum cryptography</h4>
-<p>The US National Institute of Standards and Technology completed standardisation of quantum-resistant algorithms in 2024. A migration plan must be built into this system's design philosophy. On the technical specifics, collaboration with Japan's Information-technology Promotion Agency and the National Institute of Advanced Industrial Science and Technology would be appropriate. What matters is embedding <em>the possibility of migration</em> into the design from the outset.</p>
+<h4>The fingerprint (hash) survives</h4>
+<p>Under quantum search, the strength of a SHA-256 hash falls to its square root. That is a reduction, not a collapse, and it is recovered by lengthening the digest. Identification — <em>what</em> was registered — can be preserved into the quantum era.</p>
 </div>
 
-<div class="pullquote">Quantum computing is not only a threat but an opportunity.<br>Whichever country implements a quantum-resistant chain first<br>will hold the next generation's standard for intellectual property.<br>Japan has that opening.</div>
+<div class="quantum-box">
+<h4>The seal (signature) does not</h4>
+<p>The signatures that vouch for <em>who</em> recorded something, and <em>when</em>, are another matter. The schemes in wide use today (RSA and elliptic-curve cryptography) do not degrade gradually under quantum computation; they can <strong>fail entirely</strong>. The exposure lies not in identification but in attribution. If back-dated records could one day be forged, proof of who created first would itself be shaken.</p>
+</div>
+
+<h3>Why copyright, above all, cannot wait</h3>
+
+<p>Most systems that fix data cryptographically need that fixing to hold for a few years. Financial records soon lose operational meaning; many contracts expire. Copyright does not. Protection runs for the life of the author plus seventy years, so a work registered today by a young author may require verification <strong>beyond the year 2150</strong>. Intellectual property registries may be among the longest-lived cryptographic applications in real use.</p>
+
+<div class="quantum-box">
+<h4>Four provisions</h4>
+<p><strong>1. Algorithm identifiers</strong> — every record names its hash and signature schemes explicitly. No implicit algorithms.<br>
+<strong>2. Dual signatures</strong> — during a declared transition, records may carry both a classical and a post-quantum signature.<br>
+<strong>3. Re-anchoring</strong> — existing records are re-signed under new algorithms, referencing the prior anchor to preserve the original time. This must not require action by the registrant, who may no longer be living.<br>
+<strong>4. Deprecation</strong> — a published mechanism for declaring that an algorithm is no longer accepted for new records but remains accepted for verifying old ones.</p>
+</div>
+
+<p>In August 2024 the US National Institute of Standards and Technology published its first post-quantum standards (for signatures, ML-DSA in FIPS 204 and SLH-DSA in FIPS 205). UCA does not fix on any one of them; it requires that <strong>the choice be replaceable</strong>. Selection and the migration plan would best be developed with Japan's Information-technology Promotion Agency and the National Institute of Advanced Industrial Science and Technology. Details are in Section 8 of the <a href="https://yymm77.github.io/seimei-kagaku/uca-technical-specification.html" style="color:var(--teal);text-decoration:underline;">technical specification</a>.</p>
+
+<div class="pullquote">Quantum computing is a threat and an opportunity at once.<br>Whichever country first designs records that can still be verified seventy years on<br>will hold the next generation's standard for intellectual property.<br>Japan has that opening.</div>
 </section>
 
 <section class="section" id="e5">
@@ -970,6 +1060,16 @@ hr.rule { border: none; border-top: 1px solid var(--border); margin: 2em 0; }
 <p>Existing ISCC work already constrains the party that <em>declares</em> a work, through a transparency log. Nothing constrains the party that <em>ingests</em> it. UCA now specifies a corpus commitment log applying the same RFC 6962 construction to the operator, with one structural change: the membership tree is sorted rather than append-ordered, which permits <strong>non-membership proofs</strong>.</p>
 
 <p>That change matters more than it appears. Without it, "present" is provable and "absent" is not — leaving unconstrained precisely the verdict an operator has a financial incentive to falsify.</p>
+
+<h3>Separating the one who answers from the one who checks (added December 2026)</h3>
+
+<p>Self-reporting under financial pressure is not transparency. An operator with an incentive to answer "absent" can answer "absent". Layer 5 (audit) of the specification therefore has the operator publish the root of its corpus tree before training, and has a <strong>party independent of the operator</strong> check each returned attestation against it. In Certificate Transparency, from which RFC 6962 comes, monitors and auditors separate from the log operator likewise verify the log.</p>
+
+<p>Never connect the one who answers to the one who checks. This is the logic of third-party certification in product safety, and it is becoming a general principle wherever work is delegated to AI: firms running quantum computations through AI agents have begun having an independent checking agent compare each agent's report against the execution record. A false "absent" is still possible under this design, but it is signed, timestamped and non-repudiable. <strong>The aim is not to make fraud impossible, but to make it leave a permanent, attributable record.</strong></p>
+
+<h3>The quantum section has been rewritten (December 2026)</h3>
+
+<p>The first version of Section 4 said quantum computers might undermine SHA-256 itself. More precisely, what quantum computation endangers is not the fingerprint (hash) but the seal (signature). Section 4 has been revised to match Section 8 of the specification.</p>
 
 <h3>Limitations are now stated rather than left to be found</h3>
 
