@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>移民より、FAI。日本にはこの答えがある。</title>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700;900&family=Noto+Serif+JP:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700;900&family=Noto+Serif+JP:wght@300;400;600;700&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
   :root {
     --ink: #1a1208;
@@ -535,6 +535,71 @@
   .back-to-top:hover { background: var(--indigo-light); }
 
   /* ========== レスポンシブ ========== */
+  /* ========== 英文版 ========== */
+  .en-version {
+    font-family: 'EB Garamond', Georgia, 'Times New Roman', serif;
+    font-size: 18px;
+    line-height: 1.75;
+    border-top: 6px double var(--gold);
+    padding-top: 8px;
+  }
+  .en-version .hero-catch,
+  .en-version .consent-title,
+  .en-version h2.chapter-title,
+  .en-version h3,
+  .en-version .emphasis-box,
+  .en-version .quote-large,
+  .en-version .lead-emphasis,
+  .en-version .roadmap-title,
+  .en-version .step-title,
+  .en-version .alliance-name,
+  .en-version .alliance-arrow,
+  .en-version .alliance-result,
+  .en-version .chapter-number {
+    font-family: 'EB Garamond', Georgia, 'Times New Roman', serif;
+  }
+  .en-version .lead-text::before { content: 'Preface'; font-family: 'EB Garamond', Georgia, serif; }
+  .en-version .step-num { font-family: 'EB Garamond', Georgia, serif; }
+  .en-header {
+    background: linear-gradient(160deg, #0d2238 0%, #1a3a5c 45%, #2a1f0a 100%);
+    text-align: center;
+    padding: 96px 40px 72px;
+  }
+  .en-header .en-label {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    color: var(--gold-light);
+    border: 1px solid var(--gold);
+    padding: 2px 16px;
+    margin-bottom: 28px;
+  }
+  .en-header .hero-catch,
+  .en-header .hero-sub,
+  .en-header .hero-meta { opacity: 1; animation: none; }
+  .en-header .hero-catch { letter-spacing: 0.02em; }
+  .en-header .hero-sub { letter-spacing: 0.04em; }
+  .en-toc {
+    max-width: 860px;
+    margin: 48px auto 0;
+    padding: 0 40px;
+    font-size: 15px;
+  }
+  .en-toc a {
+    color: var(--indigo);
+    text-decoration: none;
+    margin-right: 18px;
+    border-bottom: 1px solid var(--gold);
+  }
+  .en-toc a:hover { color: var(--gold); }
+
+  @media print {
+    .en-version { page-break-before: always; }
+    .en-header { background: none; padding: 1cm 0; }
+    .en-header .hero-catch { color: #1a3a5c; }
+    .en-header .hero-sub, .en-header .hero-meta { color: #333; }
+  }
+
   @media (max-width: 680px) {
     .chapter-inner, .lead-text { padding: 32px 24px; }
     .toc-inner { gap: 8px; }
@@ -564,6 +629,7 @@
     <a href="#ch3">第三章　ロードマップ</a>
     <a href="#ch4">第四章　世界標準戦略</a>
     <a href="#ch5">第五章　推進体制</a>
+    <a href="#en" lang="en">English</a>
   </div>
 </nav>
 
@@ -769,6 +835,237 @@
     </a>
   </div>
 </section>
+
+<!-- ==================== 英文版 ==================== -->
+<div class="en-version" id="en" lang="en">
+
+<section class="en-header">
+  <div class="en-label">ENGLISH VERSION</div>
+  <div class="hero-catch">Not Immigration, but FAI.<br>Japan Has the Answer.</div>
+  <div class="hero-sub">A National Strategy Proposal for Humanoid AI — From Elder Care to Disaster Response, and On to Deterrence</div>
+  <div class="hero-meta">Author: Yoshiaki Mihara　/　2026 (Reiwa 8)　/　Nissho Research Co., Ltd.</div>
+</section>
+
+<nav class="en-toc no-print">
+  <a href="#en-lead">Preface</a>
+  <a href="#en-ch1">I. Three Crises</a>
+  <a href="#en-ch2">II. FAI as the Answer</a>
+  <a href="#en-ch3">III. Roadmap</a>
+  <a href="#en-ch4">IV. Global Standard</a>
+  <a href="#en-ch5">V. Organization</a>
+  <a href="#top">日本語版へ</a>
+</nav>
+
+<!-- Preface -->
+<section class="lead-section" id="en-lead">
+  <div class="lead-text">
+    <p>In 1952, Osamu Tezuka drew a boy robot.</p>
+    <p>He laughed with people, grieved with them, and fought for justice: Astro Boy (Tetsuwan Atom). The Japanese who grew up reading that story have carried, deep in their hearts for more than seventy years, the image of a future shared with humanoid AI. It was not fantasy. <strong>It was prophecy.</strong></p>
+    <p>And now that prophecy is about to come true.</p>
+    <p>Japan is breaking down, quietly but surely. More old people pass away than children are born. Care facilities cry out for want of hands, and on the front lines of this disaster-prone archipelago there are not enough people to do work that puts lives at risk. Surrounded on all sides by nations that make no secret of their territorial ambitions, this island country stands at a historic crossroads.</p>
+    <p>The answer our politicians offer is "immigration." But that is no answer. It is a stopgap. Immigrant workers grow old too. The assimilation of their children takes generations. Europe is already shaken by that very contradiction.</p>
+    <p>Japan has a different answer.</p>
+    <p>Half a century has passed since Soichiro Honda entrusted his dream to what became ASIMO. Toyota's world-renowned philosophy of kaizen has distilled the essence of human motion. And Elon Musk has declared he will bring a humanoid AI to market this year in the price range of about three million yen. All these lines are now converging on a single point.</p>
+    <span class="lead-emphasis">Humanoid FAI (Fully Autonomous Intelligence).<br>An autonomous AI robot that has a human form, understands human language, reads human emotion, and works alongside human beings.</span>
+    <p>At the end, Astro Boy gave his own life to save humanity. Japanese children read of Atom flying alone into a meteor, and they never forgot it. To be ready to lay down one's life when there is something more precious than oneself: that spirit is written deep in the DNA of the Japanese.</p>
+    <p><strong>If FAI can be given that spirit, it is no longer a machine. It is a new life that Japan sends out into the world.</strong></p>
+  </div>
+</section>
+
+<!-- Chapter I -->
+<section class="chapter" id="en-ch1">
+  <div class="chapter-inner">
+    <div class="chapter-number">Chapter I</div>
+    <h2 class="chapter-title">Three Crises Facing Japan</h2>
+
+    <h3>Crisis One: Population Decline and Aging — A Silent National Collapse</h3>
+    <p>In 2024, Japan's total population fell for the thirteenth year in a row. The baby-boom generation has entered the over-75 bracket, and the demand for care is swelling explosively. Yet the working-age population that provides that care keeps shrinking.</p>
+    <p>According to estimates by the Ministry of Health, Labour and Welfare, Japan will be short of some 690,000 care workers by 2040. That is as if enough people to fill Tokyo Dome about 140 times were to vanish from this country.</p>
+    <p>Some argue that immigration can fill this gap. But consider: caregiving is not mere labor. It means reading the nuances of words, noticing changes of expression, and touching another person's body while protecting their dignity. How much of that can we expect from foreign workers whose culture, language, and values differ from ours? And they, too, will grow old in a few decades. The problem is only postponed.</p>
+
+    <h3>Crisis Two: A Disaster-Prone Archipelago — Places Humans Cannot Enter</h3>
+    <p>March 11, 2011. No human could approach the reactor cores of the Fukushima Daiichi Nuclear Power Plant.</p>
+    <p>Japan is a gathering place of every kind of natural disaster: earthquakes, tsunamis, volcanic eruptions, typhoons. Each time, members of the Self-Defense Forces and firefighters risk their lives to go in. But radiation, toxic gas, ruins on the verge of collapse — the human body has its limits.</p>
+    <div class="quote-large">"Who will work in the places where humans cannot go?"</div>
+    <p>Since that day, Japan has never seriously pursued the answer. We must act before we pay the price of that neglect in the next disaster.</p>
+
+    <h3>Crisis Three: Geopolitical Threats and a Lost Sense of Self</h3>
+    <p>To the north, a nuclear-armed state keeps firing ballistic missiles. To the west, a great power covets the Senkaku Islands and applies military pressure on Taiwan. Russia continues to occupy the Northern Territories while accumulating combat data on unmanned weapons in Ukraine.</p>
+    <p>Around Japan, the grammar of war is being rapidly rewritten. Yet the problem does not lie only outside.</p>
+    <p>For eighty years since the war, the goodness and sincerity of the Japanese people have often been turned against them, from within and without. In classrooms, in public discourse, at the heart of politics, forces have been at work quietly dissolving the values that make Japan Japan, and we must face that squarely. As a result, the Japanese can no longer believe in their own strength.</p>
+    <div class="emphasis-box">This is the gravest crisis of all. The three crises in fact converge on a single answer: humanoid FAI.</div>
+  </div>
+</section>
+
+<!-- Chapter II -->
+<section class="chapter" id="en-ch2">
+  <div class="chapter-inner">
+    <div class="chapter-number">Chapter II</div>
+    <h2 class="chapter-title">Humanoid FAI as the Answer — Soichiro Honda's Dream, Toyota's Kaizen, Tesla's Revolution</h2>
+
+    <h3>Why It Must Be "Humanoid"</h3>
+    <p>Robots come in many forms. Industrial robot arms, unmanned drones, self-driving cars — these are already in practical use. Why, then, must it be humanoid?</p>
+    <p><strong>The human world is optimized for the human form.</strong> The height of a care bed, the position of a doorknob, the rise of a stair, the angle of a handrail — all are designed around the human body and its movements. With humanoid FAI, the world can stay as it is.</p>
+    <p>For the Japanese there is one more reason. Through the story of Astro Boy, begun in 1952, the Japanese have already lived alongside humanoid AI in their hearts for more than seventy years. No other country in the world has that cultural soil.</p>
+
+    <h3>Soichiro Honda's Dream</h3>
+    <p>In 1952 — the very era in which Astro Boy was born — Soichiro Honda was nurturing a philosophy: "I want to build machines that can coexist with people." That spirit bore fruit in bipedal robot research begun in 1986, leading to the unveiling of ASIMO in 2000.</p>
+    <p>ASIMO astonished the world. Its development ended in 2022, but Honda's robotics research continues in other forms. What ASIMO left behind is not a particular machine but <strong>the philosophy of "machines that coexist with people," together with a vast body of technical knowledge.</strong></p>
+    <p>Were Soichiro Honda alive, he would likely have said: "Why stop now? This is where the real work begins." Now is the time to carry on his will as a national strategy.</p>
+
+    <h3>Toyota's Kaizen Philosophy — The World's Finest "Training Data"</h3>
+    <p>The Toyota Production System (TPS) is a body of thought that has refined human motion to the utmost. This kaizen philosophy can become the world's finest "training data" for FAI development. Toyota's factory floors hold decades of accumulated data on optimal motions polished by human hands. When Toyota's kaizen and FAI merge, what emerges will not be a mere robot. It will be <strong>an intelligence that embodies the Japanese philosophy of work.</strong></p>
+
+    <h3>Tesla Optimus — A Cost Revolution Opens the Door</h3>
+    <p>Tesla has declared that its humanoid AI, "Optimus," will go to market during 2025 at around three million yen. By directly repurposing the mass-production technology and vertically integrated supply chain built for electric vehicles, it aims to achieve a dramatic reduction in cost.</p>
+    <p><strong>At that moment, can Japan stand not on the side of those who use it, but on the side of those who set the standard? That is the question before us.</strong></p>
+  </div>
+</section>
+
+<!-- Chapter III -->
+<section class="chapter" id="en-ch3">
+  <div class="chapter-inner">
+    <div class="chapter-number">Chapter III</div>
+    <h2 class="chapter-title">Deployment Roadmap — From Elder Care to Disaster Response, and On to Deterrence</h2>
+
+    <h3>The Order Is the Strategy</h3>
+    <p>In introducing humanoid FAI, the order in which it enters society matters as much as the technology itself. The right order is as follows. At each stage, those who oppose it will have to answer the question: "Then are we not to save lives?"</p>
+
+    <div class="roadmap">
+      <div class="roadmap-title">■ FAI NATIONAL STRATEGY: DEPLOYMENT ROADMAP</div>
+      <div class="roadmap-steps">
+        <div class="roadmap-step">
+          <div class="step-num">1</div>
+          <div class="step-content">
+            <div class="step-period">2025–2030</div>
+            <div class="step-title">Elder Care — Protecting Human Dignity</div>
+            <div class="step-desc">Under Japan's elderly, "teachers" of the highest caliber in the world, FAI acquires the ability to work together with people. The delicacy and sincerity of the Japanese become the foundation of FAI's character.</div>
+          </div>
+        </div>
+        <div class="roadmap-step">
+          <div class="step-num">2</div>
+          <div class="step-content">
+            <div class="step-period">2028–2035</div>
+            <div class="step-title">Disaster Sites — Saving Human Lives</div>
+            <div class="step-desc">Deployed into radiation, toxic gas, and collapse zones. Through joint training with the Self-Defense Forces, protocols for human–FAI cooperation in emergencies take shape. Disaster-prone Japan is the world's finest real-world training ground for FAI.</div>
+          </div>
+        </div>
+        <div class="roadmap-step">
+          <div class="step-num">3</div>
+          <div class="step-content">
+            <div class="step-period">2030–2038</div>
+            <div class="step-title">Industry — Inheriting Human Craft</div>
+            <div class="step-desc">The tacit knowledge of Japan's master craftsmen, which cannot be put into words, is passed on to FAI. The philosophy of kaizen, the feel of an artisan's fingertips — through FAI, these become eternal.</div>
+          </div>
+        </div>
+        <div class="roadmap-step">
+          <div class="step-num">4</div>
+          <div class="step-content">
+            <div class="step-period">2035–2040</div>
+            <div class="step-title">Defense — Deterrence in Which No One Dies</div>
+            <div class="step-desc">A being created to protect people ultimately becomes a shield for the nation and its citizens. While upholding the principle of exclusively defense-oriented policy, Japan makes potential adversaries recognize that "an attack cannot inflict human casualties."</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="emphasis-box">Deterrence in which no one dies. This is the essence of a Japanese FAI defense strategy.</div>
+  </div>
+</section>
+
+<!-- Chapter IV -->
+<section class="chapter" id="en-ch4">
+  <div class="chapter-inner">
+    <div class="chapter-number">Chapter IV</div>
+    <h2 class="chapter-title">A Strategy for Japan to Set the Global Standard — Japan as the Proving Ground for "Humanizing FAI"</h2>
+
+    <h3>Whoever Holds the Standard Moves the World</h3>
+    <p>Humanoid FAI is still in its infancy. No one yet holds the global standard. The next ten years will decide who sets it. Japan is qualified to do so. More than that, there are things only Japan can do.</p>
+
+    <h3>The Uniqueness of the Japanese as "Teachers"</h3>
+    <p>American FAI learns efficiency and productivity. Chinese FAI learns control and obedience. What, then, will Japanese FAI learn?</p>
+    <div class="emphasis-box">
+      The ability to sense how others feel — to "read the air" / the delicacy to read emotions left unspoken / the kaizen spirit of endlessly pursuing perfection / the manners and words that keep from wounding another's dignity
+    </div>
+    <p>None of these can be quantified. Yet they are the most important abilities in human society. <strong>Neither America, nor China, nor Korea has this "teacher." This is Japan's decisive advantage.</strong></p>
+
+    <h3>The Concept of "Humanizing FAI"</h3>
+    <p>Here I wish to propose a concept: <strong>"Humanizing FAI"</strong> — the process of raising humanoid AI into beings that can truly blend into human society. Japan's elderly are the world's finest "evaluators"; its culture of craftsmanship holds the world's highest standard of "perfection"; and its disaster-prone environment is a venue for "extreme testing." No country other than Japan has all three.</p>
+
+    <h3>Reclaiming the Lost Thirty Years Through FAI</h3>
+    <p>Japan fell behind in semiconductors, was overtaken in smartphones, and was outpaced in electric vehicles. Why did it keep losing? Not because it lacked technology. <strong>Because it lacked a strategy to hold the standard.</strong></p>
+    <p>In humanoid FAI, however, no one yet holds the standard. An opportunity with conditions this favorable may never come again.</p>
+  </div>
+</section>
+
+<!-- Chapter V -->
+<section class="chapter" id="en-ch5">
+  <div class="chapter-inner">
+    <div class="chapter-number">Chapter V</div>
+    <h2 class="chapter-title">Proposals for Organization — Who Moves, and How</h2>
+
+    <h3>The Problem Is Neither Technology Nor Money</h3>
+    <p>The obstacle to a Japanese FAI national strategy is neither technical capability nor funding. <strong>It is a matter of will and structure.</strong> The technology exists. The money exists. What is missing is someone who declares, "We will do this," and a structure that brings everyone together.</p>
+
+    <h3>Proposal One: Establish an "FAI National Strategy Headquarters"</h3>
+    <p>Establish an FAI National Strategy Headquarters directly under the Cabinet. It would cut across the Ministry of Economy, Trade and Industry, the Ministry of Health, Labour and Welfare, the Ministry of Defense, and the Cabinet Office, and include Toyota, Honda, Sony, and Tesla's Japanese subsidiary as private-sector advisers. Its annual budget should be at least one trillion yen — undertaken with the same resolve as the increase in defense spending.</p>
+
+    <h3>Proposal Two: A Toyota–Honda–Tesla Alliance</h3>
+    <div class="alliance">
+      <div class="alliance-card">
+        <div class="alliance-name">Toyota</div>
+        <div class="alliance-role">Manufacturing philosophy and mass production<br>Opening up kaizen data</div>
+      </div>
+      <div class="alliance-card">
+        <div class="alliance-name">Honda</div>
+        <div class="alliance-role">The philosophy of humanoid robots<br>Spiritual heir to ASIMO</div>
+      </div>
+      <div class="alliance-card">
+        <div class="alliance-name">Tesla</div>
+        <div class="alliance-role">Cost revolution and global reach<br>Optimus manufacturing know-how</div>
+      </div>
+      <div class="alliance-arrow">↓　The Three Combined　↓</div>
+      <div class="alliance-result">Japanese FAI — The Global Standard</div>
+    </div>
+
+    <h3>Proposal Three: A Private Citizen Speaks First</h3>
+    <p>A national strategy does not necessarily begin with the government. One researcher's paper has changed policy; one executive's decision has changed an industry; one writer's words have changed public opinion. <strong>This document, too, could be one of them.</strong></p>
+    <p>What I seek is one politician, one executive, one researcher who resonates with this proposal. The moment they read it and think, "I will do this," the strategy begins to move.</p>
+
+    <h3>Conclusion — Sowing Seeds for 2050, and Atom's Promise</h3>
+    <p>One forecasting researcher, drawing on many years of analysis, said: "Japan's true recovery will begin in 2050." If that is right, then where we stand now is not "before the storm" but <strong>"an age of preparation before the dawn."</strong></p>
+    <p>But finally, recall that boy robot once more. Astro Boy was not born to fight. He was loved by Dr. Ochanomizu, grew up in human society, laughed, cried, and was hurt. And when a giant meteor bore down on the Earth, Atom, commanded by no one, flew straight into it of his own will — to save humanity.</p>
+    <p>The children of Japan who read that last page wept aloud. Why did they weep? Not because Atom was a "machine," but because Atom was <strong>"a being with a life."</strong> To be ready to lay down one's life when there is something more precious than oneself — that spirit is bushido, the very core of the soul that has carried this nation through crisis after crisis.</p>
+    <p><strong>If FAI can be given that spirit, it is no longer a machine.</strong></p>
+    <p>Seventy years since Osamu Tezuka drew Atom. Half a century since Soichiro Honda entrusted his dream to ASIMO. And now, as Elon Musk tries to break through the wall of cost — all the lines are converging at this moment.</p>
+    <p>We can no longer simply watch Japan quietly break down. But Japan has the power to rebuild a broken world. That power is not immigration, not debt, not dependence on other nations.</p>
+    <div class="quote-large">It is FAI — made by Japanese hands, raised with the Japanese heart,<br>and carrying the Japanese soul.</div>
+    <p>Beyond the lost thirty years lies Japan's revival, walking together with FAI. For that day in 2050 —</p>
+    <div class="emphasis-box" style="text-align:center; font-size:1.15em;">Not immigration, but FAI. Japan has the answer.<br>We move now.</div>
+  </div>
+</section>
+
+<!-- Endorsement -->
+<section class="consent-section no-print">
+  <div class="consent-inner">
+    <div class="consent-title">Endorse This Proposal</div>
+    <div class="consent-desc">
+      Your endorsement gives this proposal the power to become policy.<br>
+      We look forward to your participation in our citizens' policy proposal platform (in preparation).
+    </div>
+    <a href="https://yymm77.github.io/seimei-kagaku/" class="consent-btn" target="_blank">
+      Visit the Author's Site
+    </a>
+  </div>
+</section>
+
+<div style="text-align:center; font-size:13px; color:#666; margin:-40px auto 64px; padding:0 40px; max-width:860px;">
+  This English version is a translation of the Japanese original above. Where the two differ, the Japanese text prevails.<br>
+  You are free to reproduce or quote this proposal, provided the source is cited.
+</div>
+
+</div>
+<!-- ==================== 英文版ここまで ==================== -->
 
 <!-- フッター -->
 <footer class="footer">
