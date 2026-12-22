@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="日昇リサーチ 予測技術ポータル">
 <meta property="og:locale" content="ja_JP">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","@id":"https://yymm77.github.io/seimei-kagaku/hoi-yotei.html#app","name":"方位予定帖","alternateName":"Hōi Yotei-chō","url":"https://yymm77.github.io/seimei-kagaku/hoi-yotei.html","applicationCategory":"LifestyleApplication","operatingSystem":"ブラウザ（パソコン・スマートフォン）","inLanguage":["ja","en"],"description":"予定を書き込むと、その日の九星の方位盤（年盤・月盤・日盤）が重なる予定帳。過去の予定を取り込み、自分の出来事とその日の方位盤を照らして確かめられる。","offers":[{"@type":"Offer","name":"無料で使える範囲（予定の記録と今日の日盤）","price":"0","priceCurrency":"JPY"},{"@type":"Offer","name":"購入（購入日から1年間・自動更新なし）","price":"1000","priceCurrency":"JPY"}],"subjectOf":{"@type":"WebPage","url":"https://yymm77.github.io/seimei-kagaku/hoi-yotei-kaisetsu.html"},"publisher":{"@type":"Organization","name":"日昇リサーチ株式会社"}}
+{"@context":"https://schema.org","@type":"WebApplication","@id":"https://yymm77.github.io/seimei-kagaku/hoi-yotei.html#app","name":"方位予定帖","alternateName":"Hōi Yotei-chō","url":"https://yymm77.github.io/seimei-kagaku/hoi-yotei.html","applicationCategory":"LifestyleApplication","operatingSystem":"ブラウザ（パソコン・スマートフォン）","inLanguage":["ja","en"],"description":"予定を書き込むと、その日の九星の方位盤（年盤・月盤・日盤）が重なる予定帳。過去の予定を取り込み、自分の出来事とその日の方位盤を照らして確かめられる。","offers":[{"@type":"Offer","name":"無料で使える範囲（予定の記録と、今日と過去30日の方位盤）","price":"0","priceCurrency":"JPY"},{"@type":"Offer","name":"購入（購入日から1年間・自動更新なし）","price":"1000","priceCurrency":"JPY"}],"subjectOf":{"@type":"WebPage","url":"https://yymm77.github.io/seimei-kagaku/hoi-yotei-kaisetsu.html"},"publisher":{"@type":"Organization","name":"日昇リサーチ株式会社"}}
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-V0EMF3WHLM"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-V0EMF3WHLM');</script>
@@ -553,7 +553,7 @@ header h1 { letter-spacing: .12em; }
 
 <div class="main">
 
-  <p class="intro">予定を書き込むと、その日の方位盤が重なります。予定の記録と今日の日盤は無料です。ほかの日の方位盤・月盤・年盤・吉凶の色分けは、購入（1,000円・購入日から1年間）で開きます。<a href="hoi-yotei-kaisetsu.html">はじめての方へ：方位予定帖とは</a></p>
+  <p class="intro">予定を書き込むと、その日の方位盤が重なります。予定の記録と、今日と過去30日の方位盤は無料です。これから先の日の方位盤、年表示の色分け、吉の重なる日などは、購入（1,000円・購入日から1年間）で開きます。<a href="hoi-yotei-kaisetsu.html">はじめての方へ：方位予定帖とは</a></p>
   <div class="lic-state" id="lic-state"></div>
   <div class="nudge" id="birth-nudge" role="status" hidden></div>
 
@@ -588,7 +588,8 @@ header h1 { letter-spacing: .12em; }
       <div class="buy-price">1,000円<span>（税込）</span></div>
       <ul class="buy-list">
         <li>購入日から1年間。自動更新はありません</li>
-        <li>すべての日の方位盤（日盤・月盤・年盤）と吉凶の色分け、凶の理由</li>
+        <li>これから先もふくめ、すべての日の方位盤（日盤・月盤・年盤）と吉凶の色分け、凶の理由</li>
+        <li>吉の重なる日の検索と、年表示の吉凶の色分け</li>
         <li>月表示をなぞると付いてくる、星が回る方位盤</li>
         <li>期限が過ぎても、書いた予定はそのまま使えます</li>
       </ul>
@@ -791,7 +792,7 @@ header h1 { letter-spacing: .12em; }
   <!-- 暦の確かさ -->
   <section class="koyomi-note">
     <h2>自分の過去で確かめる</h2>
-    <p style="max-width:70ch">方位は、信じるか信じないかではなく、確かめるものだと考えています。「カレンダー連携」で過去の予定を取り込むと、体を壊した日、大事な人に出会った日、試験に受かった日、しくじった日が、その日の方位盤と並びます。でたらめに選んだ日と方角でも、歳破・月破・日破のどれかには35％ほど当たります。あなたの過去の大きな出来事のうち、凶の盤の日に起きたものがそれをどれだけ上回るか、数えてみてください。考え方は<a href="hoi-yotei-kaisetsu.html">方位予定帖とは</a>にまとめています。</p>
+    <p style="max-width:70ch">方位は、信じるか信じないかではなく、確かめるものだと考えています。「カレンダー連携」で過去の予定を取り込むと、体を壊した日、大事な人に出会った日、試験に受かった日、しくじった日が、その日の方位盤と並びます。でたらめに選んだ日と方角でも、歳破・月破・日破のどれかには35％ほど当たります。あなたの過去の大きな出来事のうち、凶の盤の日に起きたものがそれをどれだけ上回るか、数えてみてください。過去30日分は、購入の前に無料で試せます。考え方は<a href="hoi-yotei-kaisetsu.html">方位予定帖とは</a>にまとめています。</p>
     <h2>この暦の確かさ</h2>
     <ul>
       <li>節入り・夏至・冬至の時刻は天文計算で1900〜2100年分を求め、国立天文台『暦要項』と照らして差は1分以内です。</li>
@@ -955,6 +956,10 @@ const BAN_GRID = [['NW','N','NE'],['W','C','E'],['SW','S','SE']];
 const LABEL_ORDER = ['吉','普通','吉凶','小凶','凶','大凶','最大凶','超最大凶'];
 
 function isOpen() { return PERSONAL || !!(lic && lic.key && lic.expires && lic.expires >= todayISO()); }
+// 無料で見られる範囲：今日と、過去30日（日盤・月盤・年盤とも）。これから先の日と、それより前は購入後
+const FREE_DAYS = 30;
+function freeFrom() { const n = new Date(); return toISO(new Date(n.getFullYear(), n.getMonth(), n.getDate() - FREE_DAYS)); }
+function canSee(iso) { return isOpen() || (iso <= todayISO() && iso >= freeFrom()); }
 function saveItems() { if (!lsSet(ST_ITEMS, items)) showMsg('f-msg', 'この端末に保存できませんでした。ブラウザの設定をご確認ください。'); }
 function showMsg(id, text, ok) { const el = document.getElementById(id); el.textContent = text; el.style.color = ok ? 'var(--done-fg)' : ''; }
 
@@ -1077,9 +1082,9 @@ const ST_LVTEXT = 'hoi_yotei_lvtext';
 let lvText = lsGet(ST_LVTEXT, true) !== false;
 const LV_TEXT = { '良': '吉', '並': '普', 'やや注意': '凶', '注意': '大凶' };   // 色に頼らず読める四段階の文字
 const KASA_NAME = { off: 'なし', gm: '月盤・日盤', all: '年盤・月盤・日盤' };
-// 背景色：選んだ盤の八方位の平均で色分け（未購入は今日だけ）
+// 背景色：選んだ盤の八方位の平均で色分け（未購入は今日と過去30日だけ）
 function luckLv(iso, info, bs) {
-  if (!bs || !info || luckBan === 'off' || !(isOpen() || iso === todayISO())) return '';
+  if (!bs || !info || luckBan === 'off' || !canSee(iso)) return '';
   return luckLevel(luckAvg(bs.hon, info, luckBan));
 }
 // 盤が切り替わる日（月盤は節入り、年盤は立春）は、切り替わる時刻までを前の盤の色で塗る。
@@ -1098,7 +1103,7 @@ function splitStyle(info, bs, ban, lvNow) {
 }
 function lvTextHTML(lv) { return lvText && lv ? `<span class="cal-lv lv-${lv}" title="${BAN_NAME[luckBan]}の平均">${LV_TEXT[lv]}</span>` : ''; }
 function luckClass(iso, info, bs) {
-  if (!bs || !info || luckBan === 'off' || !(isOpen() || iso === todayISO())) return '';
+  if (!bs || !info || luckBan === 'off' || !canSee(iso)) return '';
   return 'lv-' + luckLevel(luckAvg(bs.hon, info, luckBan));
 }
 // 吉の重なる方位（同じ方位が、選んだ階層のすべての盤で「吉」）
@@ -1147,7 +1152,7 @@ function renderSwitchNote() {
   const bs = kBirthStars();
   lg.innerHTML = bs && luckBan !== 'off' ? `<div class="luck-legend"><span>背景色：${BAN_NAME[luckBan]}の八方位の吉凶の平均</span>
     ${LUCK_LEVELS.map(l => `<span><span class="sw l-${l}"></span>${lvText ? `「${LV_TEXT[l]}」` : ''}${l}</span>`).join('')}
-    <span>${isOpen() ? '平均なので、凶の方位がある日も「良」になり得ます。行き先の方位は方位盤で確かめてください。' : '今日の分だけ色が付きます。購入すると全部の日に付きます。'}</span>
+    <span>${isOpen() ? '平均なので、凶の方位がある日も「良」になり得ます。行き先の方位は方位盤で確かめてください。' : '今日と過去30日の分だけ色が付きます。購入すると全部の日に付きます。'}</span>
     ${luckBan === 'getsu' || luckBan === 'nen' ? '<span>盤が切り替わる日（月盤は節入り、年盤は立春）は、枠の左端を0時・右端を24時として、切り替わる時刻までを前の盤の色で塗っています。</span>' : ''}
     <span>※${HA_NOTE}</span>
     ${kasaMode !== 'off' && isOpen() ? `<span>枠で囲んだ日：${KASA_NAME[kasaMode]}のすべてで同じ方位が「吉」になる日。札の方位がその吉方位です。</span>` : ''}</div>` : '';
@@ -1173,7 +1178,7 @@ function renderBirthNudge() {
   if (kBirthStars()) { el.hidden = true; el.innerHTML = ''; return; }
   el.hidden = false;
   el.innerHTML = `<div class="nudge-t">${PERSONAL ? '生年月日を登録してください' : isOpen() ? 'ご購入ありがとうございます。最後に、生年月日を登録してください' : 'はじめに、生年月日を登録してください'}</div>
-    <div class="nudge-b">方位の吉凶は、ご本人の本命星から見て決まります。登録すると、${isOpen() ? 'すべての日の方位盤が' : '今日の方位盤が'}吉凶で色分けされ、凶の方位にはその理由が出ます。生年月日はこの端末の中にだけ保存します。</div>
+    <div class="nudge-b">方位の吉凶は、ご本人の本命星から見て決まります。登録すると、${isOpen() ? 'すべての日の方位盤が' : '今日と過去30日の方位盤が'}吉凶で色分けされ、凶の方位にはその理由が出ます。生年月日はこの端末の中にだけ保存します。</div>
     <div><button type="button" class="btn-primary" id="nudge-btn">生年月日を登録する</button></div>`;
   document.getElementById('nudge-btn').addEventListener('click', () => openPanel('kset', true));
 }
@@ -1197,6 +1202,11 @@ function renderLicState() {
     el.innerHTML = `<span class="pill-off">期限切れ</span> 方位盤の有効期限が過ぎました。予定はこれまでどおり使えます。<button type="button" class="btn-sm btn-cancel" data-open-lic>購入する</button>`;
   } else {
     el.innerHTML = '';
+  }
+  if (!isOpen()) {
+    const [, fm, fd] = freeFrom().split('-').map(Number);
+    el.innerHTML += `${el.innerHTML ? '<br>' : ''}<span class="pill-ok">無料</span> <span>${fm}月${fd}日から今日までの方位盤を、日盤・月盤・年盤ともご覧になれます。</span> <button type="button" class="btn-sm btn-cancel" data-open-cal>過去の予定を取り込む</button>`;
+    el.querySelector('[data-open-cal]').addEventListener('click', () => openPanel('calPanel', true));
   }
   el.querySelectorAll('[data-open-lic]').forEach(b => b.addEventListener('click', () => openPanel('lic', true)));
 }
@@ -1318,15 +1328,15 @@ function houiHTML(iso) {
   if (!KK) return '';
   const [y,m,d] = iso.split('-').map(Number);
   let info; try { info = KK.dayInfo(y,m,d); } catch (e) { return ''; }
-  const open = isOpen(), isToday = iso === todayISO();
+  const open = canSee(iso), isToday = iso === todayISO();
   const tabs = ['nichi','getsu','nen'].map(k =>
     `<button type="button" data-ban="${k}" aria-pressed="${k===kBan}">${BAN_NAME[k]}${!open && k !== 'nichi' ? '（購入後）' : ''}</button>`).join('');
   const head = `<div class="houi-top"><h3>${m}月${d}日の方位盤</h3><div class="ban-tabs" role="group" aria-label="盤の切り替え">${tabs}</div>${EKI_BTN(iso)}</div>`;
 
-  // 未購入：今日の日盤だけ見られる
-  if (!open && (!isToday || kBan !== 'nichi')) {
+  // 未購入：今日と過去30日だけ見られる
+  if (!open) {
     return `<div class="houi">${head}<div class="locked">
-      <p><b>${!isToday ? 'ほかの日の方位盤' : BAN_NAME[kBan]}</b>は、購入後にご覧になれます。今日の日盤は無料でご覧いただけます。</p>
+      <p><b>${iso > todayISO() ? 'これから先の日の方位盤' : 'この日の方位盤'}</b>は、購入後にご覧になれます。今日と過去30日の方位盤は無料でご覧いただけます。</p>
       <p class="kset-note">1,000円で購入日から1年間、すべての日の日盤・月盤・年盤と、吉凶の色分け・凶の理由が見られます。</p>
       <div class="btn-row" style="justify-content:flex-start"><button type="button" class="btn-primary" data-open-lic>購入・解錠</button>
       ${!isToday ? `<button type="button" class="btn-cancel" data-go-today>今日の盤を見る</button>` : ''}</div></div></div>`;
@@ -1420,7 +1430,7 @@ function hbBuild() {
   document.body.appendChild(hbEl);
 }
 function hbPlace(center) {
-  const bs = isOpen() ? kBirthStars() : null;
+  const bs = hbIso && canSee(hbIso.slice(0, 10)) ? kBirthStars() : null;
   const j = bs ? (center === hbTarget && hbJT ? hbJT : KK.judge(bs.hon, center)) : null;   // 回っている途中の盤には破を重ねない
   hbEl.querySelectorAll('.hban-star').forEach(el => {
     const n = Number(el.dataset.star), key = HB_PATH[((n - center) % 9 + 9) % 9], [x,y] = HB_XY[key];
@@ -1452,13 +1462,13 @@ function hbShow(iso, force) {
     const [y,m,d] = iso.split('-').map(Number);
     let info; try { info = KK.dayInfo(y,m,d); } catch (e) { return; }
     if (!force && iso !== hbBanIso) { hbBan = 'nichi'; hbBanIso = iso; }   // 別の日に移ったら日盤から
-    const ban = force ? force.ban : isOpen() ? hbBan : 'nichi';
+    const ban = force ? force.ban : canSee(iso) ? hbBan : 'nichi';
     const c = ban === 'nen' ? info.nen : ban === 'getsu' ? info.getsu : info.nichi;
     document.getElementById('hb-date').textContent = force && force.label ? force.label : `${m}月${d}日（${WEEKDAYS[new Date(y,m-1,d).getDay()]}）`;
     document.getElementById('hb-ban').textContent = ban === 'nichi' ? `${BAN_NAME[ban]}・${info.ton.motion || info.ton.type}` : BAN_NAME[ban];
     const bs = kBirthStars(), foot = document.getElementById('hb-foot');
-    hbJT = bs && isOpen() ? jBan(bs.hon, info, ban) : null;
-    if (!isOpen()) foot.textContent = '購入すると吉凶の色と凶方位が出ます';
+    hbJT = bs && canSee(iso) ? jBan(bs.hon, info, ban) : null;
+    if (!canSee(iso)) foot.textContent = '購入すると吉凶の色と凶方位が出ます';
     else if (bs) {
       const kyou = KK.DIRS.map(k => hbJT[k]).filter(r => r.kyou).map(r => r.dir + r.label + (r.ha ? '（' + r.ha + '）' : ''));
       const next = BAN_NAME[HB_ORDER[(HB_ORDER.indexOf(ban) + 1) % 3]];
@@ -1626,9 +1636,9 @@ function closeCtx() { const m = document.getElementById('ctx-menu'); if (m) m.re
     if (!cell || !hbEl || !hbEl.classList.contains('on')) return;
     const iso = cell.dataset.date;
     if (iso !== hbBanIso) { hbBanIso = iso; hbBan = 'nichi'; }
-    else if (isOpen()) hbBan = HB_ORDER[(HB_ORDER.indexOf(hbBan) + 1) % 3];
+    else if (canSee(iso)) hbBan = HB_ORDER[(HB_ORDER.indexOf(hbBan) + 1) % 3];
     hbIso = null; hbShow(iso);
-    if (!isOpen()) document.getElementById('hb-foot').textContent = '月盤・年盤は購入後にご覧になれます';
+    if (!canSee(iso)) document.getElementById('hb-foot').textContent = '月盤・年盤は購入後にご覧になれます';
   });
 })();
 
@@ -1806,7 +1816,7 @@ function dirLineHTML(item) {
   const az = r.azimuth.toFixed(1) + '°';
   let judge = '';
   if (!r.judged) judge = '<span class="tag k-吉凶">境界のため判定しない</span>';
-  else if (!isOpen() && g.jday !== todayISO()) judge = '<span>吉凶は購入後にご覧になれます</span>';
+  else if (!canSee(g.jday)) judge = '<span>吉凶は購入後にご覧になれます</span>';
   else if (!g.labels) judge = '<span>生年月日を登録すると吉凶が出ます</span>';
   else judge = g.labels.map(l => `<span class="tag k-${l.label}">${BAN_NAME[l.ban]} ${l.label}${l.ha ? '（' + l.ha + '）' : ''}</span>`).join('');
   const notes = [...r.notes.filter(n => !/判定しない/.test(n))];
