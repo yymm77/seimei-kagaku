@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V0EMF3WHLM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-V0EMF3WHLM');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>グラフの仕組みの研究室｜牧正人史 姓名科学</title>
+<meta name="description" content="牧正人史先生の人生グラフとマシレグラフが、画数と生年月日からどう作られていたかを、原典640図と実物の出力から確かめた記録です。55歳から先のグラフも描けます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Zen+Old+Mincho:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1a1208;--paper:#f5f0e8;--card:#fbf8f2;--gold:#b8960c;--shu:#c0392b;--ai:#1a5fa0;--indigo:#1a3a5c;--rule:#d9ccb2;--mute:#6b5d48;--book:#a89f8d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif JP","游明朝",serif;font-size:17px;line-height:1.95;letter-spacing:.02em}
+a{color:var(--indigo)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+header.masthead{background:var(--indigo);color:var(--paper);border-bottom:6px solid var(--gold)}
+.mast-in,main{max-width:1000px;margin:0 auto;padding-left:22px;padding-right:22px}
+.mast-in{padding-top:40px;padding-bottom:32px}
+h1,h2,h3{font-family:"Zen Old Mincho",serif;line-height:1.5;text-wrap:balance}
+h1{font-weight:900;font-size:clamp(28px,5vw,42px);letter-spacing:.06em;margin:0 0 14px}
+.mast-in p{max-width:40em;margin:0;color:#efe8d8;font-size:16px}
+main{padding-top:30px;padding-bottom:70px}
+section{margin-bottom:48px}
+h2{font-size:24px;color:var(--indigo);border-left:6px solid var(--gold);padding-left:12px;margin:0 0 12px}
+h3{font-size:18px;margin:26px 0 6px}
+p{max-width:44em;margin:0 0 14px}
+.note{font-size:14px;color:var(--mute);line-height:1.8}
+.card{border:1px solid var(--rule);background:var(--card);padding:20px 22px}
+.row{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:end;margin-bottom:12px}
+label{font-size:14px;color:var(--mute);display:flex;flex-direction:column;gap:4px;line-height:1.5}
+input,select{font:16px "Noto Serif JP",serif;padding:8px 10px;min-height:44px;border:1px solid #bfae8a;background:#fff;color:var(--ink);width:10em}
+input.s{width:7em}
+.err{color:var(--shu);font-size:14px;min-height:1.6em}
+.fig{position:relative;height:clamp(290px,42vw,410px);background:#fff;border:1px solid var(--rule)}
+.fig.low{height:clamp(230px,30vw,290px)}
+.fig svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fig text{font-family:"Noto Serif JP",serif}
+.key{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px;color:var(--mute);margin:6px 0 0}
+.key i{display:inline-block;width:16px;height:9px;margin-right:6px}
+.key i.l{height:3px;vertical-align:4px}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;font-size:13px;line-height:1.6;padding:6px 10px;white-space:nowrap;display:none;z-index:2}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.75}
+th,td{border-bottom:1px solid var(--rule);padding:9px 10px;text-align:left;vertical-align:top}
+th{color:var(--mute);font-weight:600;font-size:14px;white-space:nowrap}
+td.k{font-weight:700;white-space:nowrap}
+.ok{color:#2d6a4f;font-weight:700;white-space:nowrap}.no{color:var(--shu);font-weight:700;white-space:nowrap}.un{color:#7a5f00;font-weight:700;white-space:nowrap}
+details{margin-top:10px;font-size:14px}summary{cursor:pointer;color:var(--indigo)}
+details .scroll{max-height:320px;overflow:auto}
+footer{border-top:1px solid var(--rule);padding-top:18px;font-size:14px;color:var(--mute)}
+@media(max-width:700px){.two{grid-template-columns:1fr}.card{padding:16px 14px}body{font-size:16px}table.st,table.st tbody,table.st tr,table.st td{display:block}table.st thead{display:none}table.st td{border:0;padding:2px 0}table.st tr{border-bottom:1px solid var(--rule);padding:10px 0}}
+</style>
+</head>
+<body>
+<header class="masthead"><div class="mast-in">
+  <h1>グラフの仕組みの研究室</h1>
+  <p>牧正人史先生のグラフは、名前の画数と生年月日からどのように描かれていたのか。計算の手順は公刊された本に書かれていません。原典の640図と、先生の事務所のコンピュータが昭和59年に刷り出した実物から、逆にたどって確かめました。</p>
+</div></header>
+<main>
+
+<section>
+  <h2>分かったこと</h2>
+  <p><b>グラフは、名前の画数ごとに決まった長さの波でできています。波の出発点は、生まれた日です。</b>原典巻末の人生グラフは、二つの画数の波を足したものでした。月ごと・日ごとのマシレグラフでは、同じ波が4分の1ずつ短くなって重なり、十二の数が六つの分野に一つずつ割り当てられていました。</p>
+  <p>四柱推命の干支が使われていた証拠は、まだ見つかっていません。生年月日は「波の出発点」として確かに使われています。</p>
+  <p class="note">ここで確かめたのは、グラフの<b>作り方</b>です。グラフが実際の出来事を言い当てるかどうかを確かめたものではありません。</p>
+</section>
+
+<section aria-labelledby="t1">
+  <h2 id="t1">あなたの名前で描く</h2>
+  <div class="card">
+    <div class="row">
+      <label>姓<input class="s" id="sei" value="山田" autocomplete="off"></label>
+      <label>名<input class="s" id="mei" value="太郎" autocomplete="off"></label>
+      <label>生年月日<input id="bd" type="date" value="1980-04-01" min="1900-01-01"></label>
+    </div>
+    <div class="row">
+      <label>姓の画数<input class="s" id="ns" inputmode="text"></label>
+      <label>名の画数<input class="s" id="ng" inputmode="text"></label>
+    </div>
+    <div class="err" id="err" role="alert"></div>
+    <p class="note" id="nums"></p>
+    <p class="note" style="margin:0">入れた名前と生年月日は、この画面の中だけで計算に使い、どこにも送りません。画数は旧字体で数えます。字画表にない字は「?」になるので、数字で入れてください。</p>
+  </div>
+
+  <h3>一、年ごとの人生グラフ（100歳まで）</h3>
+  <div class="row"><label>分野<select id="dom" style="width:14em"></select></label></div>
+  <div class="fig" id="f1"><svg role="img" aria-label="年ごとの人生グラフ"></svg><div class="tip"></div></div>
+  <div class="key"><span><i style="background:var(--book)"></i>原典の棒（15〜55歳）</span><span><i style="background:var(--shu)"></i>式で描いた棒</span></div>
+  <p class="note" id="n1"></p>
+  <details><summary>数値の表を開く</summary><div class="scroll"><table id="tb1"></table></div></details>
+
+  <h3>二、月ごとのマシレグラフ（試作）</h3>
+  <p>名前の数から決まる部分だけを描いたものです。実物には、まだ正体の分からない成分がもう一つ重なっています。先生の出力と同じ線にはなりません。</p>
+  <div class="row"><label>分野<select id="dom2"></select></label><label>始まりの年<input class="s" id="y0" type="number" min="1900" max="2150"></label></div>
+  <div class="fig low" id="f2"><svg role="img" aria-label="月ごとのグラフの名前の成分"></svg><div class="tip"></div></div>
+  <div class="key"><span><i class="l" style="background:var(--ai)"></i><span id="k1"></span></span><span><i class="l" style="background:var(--shu)"></i><span id="k2"></span></span></div>
+  <details><summary>数値の表を開く</summary><div class="scroll"><table id="tb2"></table></div></details>
+</section>
+
+<section>
+  <h2>波の作り方</h2>
+  <h3>1. 画数を畳む</h3>
+  <p>画数を4で割るか4倍して、2.81から11.25のあいだに収めます。3画・12画・48画は、どれも「3」になります。原典には二つ以上の組合せで同じ図を使っているものが231枚あり、その全部が、畳むと同じ数になる組合せでした。</p>
+  <h3>2. 波の長さを決める</h3>
+  <p>畳んだ数を2倍した年数で、波が一回りします。「3」なら6年、「7」なら14年です。どの画数の波も、上り下りの形は同じです。</p>
+  <h3>3. 生まれた日から回し始める</h3>
+  <p>どの波も誕生日に同じ位置から出発します。原典の棒一本は、誕生日から次の誕生日までの一年の、いちばん高い点と低い点を結んだものです。</p>
+  <h3>4. 短い波を重ねる（マシレグラフ）</h3>
+  <p>月ごと・日ごとの出力では、同じ波が4分の1、16分の1と短くなって重なります。「7」の数なら、14年、3年半、10か月半の波が一緒に動きます。</p>
+</section>
+
+<section>
+  <h2>十二の数の割り当て</h2>
+  <p>昭和59年の出力には、分野ごとに＊印と＋印の線があります。どの線がどの数で動くかを一本ずつ当てはめると、十二の数が一回ずつ、きれいに並びました。</p>
+  <div class="scroll"><table>
+    <thead><tr><th>分野</th><th>＊印（環境）</th><th>＋印（自分の力）</th><th>月ごとの一致</th><th>日ごとの一致</th></tr></thead>
+    <tbody>
+      <tr><td class="k">行動</td><td>Ⓟ</td><td>Ⓜ</td><td>0.28／0.09</td><td>0.47／0.46</td></tr>
+      <tr><td class="k">思考</td><td>Ⓠ</td><td>Ⓝ</td><td>0.28／0.84</td><td>0.44／0.79</td></tr>
+      <tr><td class="k">所得</td><td>Ⓡ</td><td>Ⓢ（弱い）</td><td>0.59／−0.17</td><td>0.43／0.25</td></tr>
+      <tr><td class="k">蓄財</td><td>Ⓞ</td><td>Ⓣ</td><td>0.74／0.55</td><td>0.73／未読</td></tr>
+      <tr><td class="k">社交</td><td>Ⓦ</td><td>Ⓤ（弱い）</td><td>0.86／0.05</td><td>0.86／0.35</td></tr>
+      <tr><td class="k">業務</td><td>Ⓧ</td><td>Ⓥ</td><td>0.32／0.24</td><td>0.68／0.55</td></tr>
+    </tbody></table></div>
+  <p class="note" style="margin-top:10px">一致は、線の上がり下がりと式の上がり下がりの相関です（＊／＋の順、1が完全な一致）。12本のうち10本で、割り当てた数が十二の数の中で最もよく合いました。Ⓢ と Ⓤ は合い方が弱く、全体の並びからの推定を含みます。</p>
+  <p>裏づけがもう一つあります。姓と名の字数が同じ人は Ⓟ と Ⓠ が必ず等しくなります。この出力の名前も姓二字・名二字で、行動と思考の＊印の線は、欄外に刷られた最低点と最高点（13.5−48.8）まで同じでした。</p>
+  <div class="two">
+    <div><h3>社交の＊印と Ⓦ29画の波</h3><div class="fig low" id="e1"><svg role="img" aria-label="社交の線と29画の波の比較"></svg></div></div>
+    <div><h3>思考の＋印と Ⓝ17画の波</h3><div class="fig low" id="e2"><svg role="img" aria-label="思考の線と17画の波の比較"></svg></div></div>
+  </div>
+  <div class="key"><span><i class="l" style="background:var(--book)"></i>先生の出力（昭和59年2月〜62年12月、月ごと）</span><span><i class="l" style="background:var(--shu)"></i>名前の数だけで描いた波（高さ・振れ幅・傾きを合わせたもの）</span></div>
+</section>
+
+<section>
+  <h2>使われている変数、いない変数</h2>
+  <table class="st">
+    <thead><tr><th>変数</th><th>判定</th><th>根拠</th></tr></thead>
+    <tbody>
+      <tr><td class="k">名前の画数（十二の数）</td><td class="ok">使われている</td><td>原典の959組で、棒の中心の動きの94％を説明できます（図の半分で式を決め、残り半分に当てても94％）。マシレグラフの割り当ては、でたらめな名前2万通りのうち、同じだけ合ったのが1通りでした。</td></tr>
+      <tr><td class="k">生年月日（出発点として）</td><td class="ok">使われている</td><td>出発点を自由に動かして探すと、原典では誕生日から約0.1年以内、日ごとの出力では数日以内の所がいちばんよく合います。</td></tr>
+      <tr><td class="k">出力した時点の名前</td><td class="ok">使われている</td><td>改名の前に刷られた出力は、当時の名前の数に合い、今の名前の数には合いません。</td></tr>
+      <tr><td class="k">日の干支（十干・十二支・六十干支）</td><td class="no">見つからない</td><td>名前の波を引いた残りに、60日で繰り返す動きは出ませんでした。</td></tr>
+      <tr><td class="k">月の干支・季節（12か月、10か月）</td><td class="no">見つからない</td><td>残りの動きに、どちらの周期の偏りも出ませんでした。</td></tr>
+      <tr><td class="k">節入り・立春・甲子の年・立運</td><td class="no">見つからない</td><td>波の出発点をそこに置いても、ほかの日に置いた場合と差がありません。</td></tr>
+      <tr><td class="k">もう一つの数</td><td class="un">あるが正体不明</td><td>所得の＊印と・印、蓄財の＋印と・印には、名前の十二の数にない波が共通して入っています。画数にすると約20と約40です。四柱推命が隠れているとすれば、ここです。</td></tr>
+    </tbody></table>
+</section>
+
+<section>
+  <h2>考え直したこと</h2>
+  <p>日ごとの出力の下には日付が並んでいて、戊と癸の日に偏っています。初めは「四柱推命の5日の巡り」の跡かと考えましたが、取り下げました。1,020件の日付は、すべて「12月15日から5日ごとに区切った73の区画に一つずつ」に収まります。5日はグラフの刻み幅でした。区画の初日がたまたま戊か癸の日に当たり、上がり下がりの途中では区画の端が山や谷になりやすいので、偏って見えたのです。</p>
+</section>
+
+<section>
+  <h2>次に確かめること</h2>
+  <p>月ごと・日ごとの検証は、一人分の出力14枚だけによるものです。生まれた日の違う別の方の出力があれば、「約20」と「約40」が人によって変わるかどうかで、それが生年月日から来る数なのか、全員に共通の数なのかを見分けられます。</p>
+  <p>原典の図では、20・36・148・263・385・498・578 の七図が式とあまり合いません。データの読み取りの誤りか、原典の図の入れ替わりかを、紙面に戻って確かめます。</p>
+</section>
+
+<footer>
+  <a href="https://yymm77.github.io/">玄関</a>｜<a href="index.html">トップ</a>｜<a href="namemaster_v5.html">姓名科学</a>｜<a href="jinsei_graph_bunya.html">分野別解説</a>｜<a href="wave-viewer.html">人生グラフ 索引</a>
+  <p style="margin-top:10px">牧正人史先生（昭和33年、姓名科学を発見）の『姓名（なまえ）』巻末640図と、昭和59年12月12日付のマシレグラフ14枚から、日昇リサーチ株式会社が2026年12月に解析しました。式は先生ご自身のものではなく、図から逆算した近似です。55歳から先は原典にない延長です。</p>
+</footer>
+</main>
+<script src="maki_core_data.js"></script>
+<script src="maki_wave_data.js"></script>
+<script>
+(function(){
+const TC=[-7.6335,20.4108,0.615,-1.3263,0.7098,-1.0459,-1.9689,9.15,-0.4999,-1.3434,-0.0023,0.2308],C0=-14.571,PAD=6.96;
+const TIER=[[2,.377],[.5,1],[.125,.498]],AMP=.29,EX={"w": {"o": [-2.8, -3.2, -2.8, -2.0, -5.0, -3.6, -3.6, -9.9, -10.3, -19.4, -25.9, -25.9, -25.2, -23.3, -18.6, -18.7, -16.1, -15.4, -17.5, -16.5, -17.5, -17.5, -16.0, -15.4, -6.6, 3.5, 3.2, 12.2, 12.9, 9.0, 9.5, 4.9, 4.5, 7.5, 4.7, 13.3, 22.3, 22.5, 31.4, 29.5, 24.6, 24.6, 19.8, 18.7, 19.6, 17.8, 22.9], "f": [-15.9, -16.4, -12.3, -5.6, -5.7, -1.7, -3.3, -12.2, -13.8, -22.6, -26.7, -24.3, -24.6, -19.3, -13.1, -12.2, -5.7, -6.2, -11.1, -9.6, -16.2, -16.7, -12.7, -11.2, -3.5, 3.6, 6.3, 14.5, 13.4, 10.1, 11.1, 4.0, 4.7, 8.2, 9.9, 18.5, 24.5, 27.1, 33.8, 28.9, 24.0, 20.8, 10.7, 9.7, 10.4, 10.7, 17.7], "r": 0.86}, "n": {"o": [26.6, 23.8, 24.0, 26.6, 28.3, 20.1, 12.8, 4.2, 2.7, 4.5, 6.0, 2.4, 1.4, -6.8, -6.3, -2.2, 2.4, 7.7, 7.0, 1.9, 2.2, 4.6, 12.7, 17.6, 11.4, 7.2, -3.2, -4.5, 0.2, 1.5, -1.2, -7.1, -15.9, -16.3, -14.4, -14.3, -15.8, -21.7, -22.9, -21.0, -18.9, -15.7, -13.2, -13.8, -12.8, -8.2, -3.5], "f": [21.2, 19.9, 20.3, 23.3, 25.0, 14.8, 7.4, 2.3, 1.4, 7.4, 9.0, 7.2, 4.8, -2.4, -0.3, 5.2, 8.8, 14.2, 9.1, 2.7, 3.5, 5.4, 12.4, 16.7, 9.8, 3.9, -3.8, -4.8, 0.7, 0.6, -1.9, -9.0, -19.7, -19.5, -17.1, -14.3, -9.8, -16.1, -20.9, -21.3, -20.0, -12.2, -7.6, -10.2, -11.9, -18.0, -16.1], "r": 0.84}};
+const DOMS=[['MS','健康（内線）'],['PR','健康（外線）'],['PW','社交（内線）'],['MU','社交（外線）'],['RW','所得（内線）'],['SU','所得（外線）'],['OQ','幸福（内線）'],['NT','幸福（外線）'],['NV','技能（内線）'],['QX','技能（外線）'],['UW','娯楽（内線）'],['VX','娯楽（外線）'],['TV','蓄財（内線）'],['OX','蓄財（外線）'],['MN','愛情（内線）'],['PQ','愛情（外線）'],['UV','職業（内線）'],['WX','職業（外線）'],['MP','性格（内線）'],['NQ','性格（外線）'],['RS','能力（内線）'],['OT','能力（外線）'],['ST','勝負（内線）'],['OR','勝負（外線）']];
+const D2=[['行動','P','M'],['思考','Q','N'],['所得','R','S'],['蓄財','O','T'],['社交','W','U'],['業務','X','V']];
+const $=i=>document.getElementById(i),C={shu:'#c0392b',ai:'#1a5fa0',book:'#a89f8d',rule:'#e6dcc8',mute:'#6b5d48',ink:'#1a1208'};
+const circ=k=>String.fromCharCode(0x24C2-12+k.charCodeAt(0)-65);
+const fold=n=>{let m=n;while(m>=11.25)m/=4;while(m<2.8125)m*=4;return m};
+const shape=p=>{let v=0;for(let k=1;k<=6;k++)v+=TC[2*k-2]*Math.cos(2*Math.PI*k*p)+TC[2*k-1]*Math.sin(2*Math.PI*k*p);return v};
+const raw=(a,b,t)=>C0+shape(t/(2*fold(a)))+shape(t/(2*fold(b)));
+const clamp=v=>Math.max(0,Math.min(100,v));
+function bar(a,b,age){let h=-1e9,l=1e9;for(let i=0;i<=12;i++){const v=raw(a,b,age+i/12);h=Math.max(h,v);l=Math.min(l,v)}return [clamp(50+(l-PAD)/2),clamp(50+(h+PAD)/2)]}
+const mwave=(n,t)=>AMP*TIER.reduce((s,[c,g])=>s+g*shape(t/(fold(n)*c)),0);
+function calc12(S,G){const fr=n=>n<=3?4:n<=6?8:n<=9?12:16,f=fr(Math.max(S.length,G.length)),top=f-S.length,bot=f-G.length,sS=S.reduce((a,b)=>a+b,0),sG=G.reduce((a,b)=>a+b,0),O=sS+sG,M=top+sS,N=sG+bot,P=O+top,Q=O+bot,R=M+N,T=S[S.length-1]+G[0],U=1+G[0];return {M,N,O,P,Q,R,S:R-T,T,U,V:R-U,W:O+1,X:R-1}}
+const JK=window.MAKI_JK||{};
+const toN=s=>[...s.replace(/\s/g,'')].map(c=>JK[c]||'?').join(',');
+const parse=s=>s.normalize('NFKC').split(/[,、\s]+/).filter(Boolean).map(Number);
+$('dom').innerHTML=DOMS.map(([k,n])=>`<option value="${k}">${n} ${circ(k[0])}${circ(k[1])}</option>`).join('');
+$('dom2').innerHTML=D2.map((d,i)=>`<option value="${i}">${d[0]}</option>`).join('');
+$('dom').value='RW';$('dom2').value='4';$('y0').value=new Date().getFullYear();
+const ln=(x1,y1,x2,y2,c,w,x='')=>`<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${c}" stroke-width="${w}" ${x}/>`;
+const tx=(x,y,s,a='middle',c=C.mute,z=12)=>`<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" font-size="${z}" text-anchor="${a}" fill="${c}">${s}</text>`;
+let H1=null,H2=null;
+function hover(id,get){const f=$(id),tip=f.querySelector('.tip');
+  const mv=e=>{const b=f.getBoundingClientRect(),x=e.clientX-b.left,r=get(x);if(!r){tip.style.display='none';return}tip.innerHTML=r;tip.style.display='block';const w=tip.offsetWidth;tip.style.left=Math.max(2,Math.min(b.width-w-4,x+12))+'px';tip.style.top='8px'};
+  f.addEventListener('pointermove',mv);f.addEventListener('pointerdown',mv);f.addEventListener('pointerleave',()=>tip.style.display='none')}
+hover('f1',x=>{if(!H1)return'';const a=Math.floor((x-H1.L)/H1.w)+15;const r=H1.rows[a-15];return r?`${a}歳（${r.y}年の誕生日から一年）<br>式 ${r.lo.toFixed(0)}〜${r.hi.toFixed(0)}点${r.b?`<br>原典 ${r.b.lo.toFixed(0)}〜${r.b.hi.toFixed(0)}点`:''}`:''});
+hover('f2',x=>{if(!H2)return'';const i=Math.round((x-H2.L)/H2.w);const r=H2.rows[i];return r?`${r.t}<br>＊ ${r.a.toFixed(1)}<br>＋ ${r.b.toFixed(1)}`:''});
+function draw(){
+  H1=H2=null;const S=parse($('ns').value),G=parse($('ng').value),bd=$('bd').value;
+  const bad=!S.length||!G.length||S.concat(G).some(v=>!(v>0&&Number.isInteger(v)));
+  $('err').textContent=bad?'画数を、字ごとに読点かカンマで区切って整数で入れてください（例：3,5）。':!bd?'生年月日を入れてください。':'';
+  if(bad||!bd){for(const i of ['f1','f2'])$(i).querySelector('svg').innerHTML='';$('nums').textContent='';$('n1').textContent='';$('tb1').innerHTML=$('tb2').innerHTML='';return}
+  const n=calc12(S,G),B=new Date(bd+'T12:00:00'),by=B.getFullYear();
+  $('nums').textContent='十二の数　'+Object.entries(n).map(([k,v])=>circ(k)+v).join('　');
+  // 年ごと
+  {const f=$('f1'),W=f.clientWidth,H=f.clientHeight,k=$('dom').value,a=n[k[0]],b=n[k[1]],L=34,R=22,T=24,Bt=42,w=(W-L-R)/86,X=t=>L+(t-15)*w,Y=p=>T+(1-p/100)*(H-T-Bt);
+  const lk=window.makiLookup?window.makiLookup(a,b):{},bk={};if(lk.status==='ok')lk.rows.forEach(r=>bk[r.age]=r);
+  let s='';for(const p of [0,25,50,75,100])s+=ln(L,Y(p),W-R,Y(p),p===50?C.book:C.rule,1)+tx(L-6,Y(p)+4,p,'end');
+  s+=`<rect x="${X(56)}" y="${T}" width="${W-R-X(56)}" height="${H-T-Bt}" fill="${C.shu}" opacity=".05"/>`+tx(X(56)+4,T-8,'ここから先は式による延長','start');
+  for(let t=20;t<=100;t+=W<560?20:10)s+=tx(X(t)+w/2,H-Bt+17,t+'歳')+tx(X(t)+w/2,H-Bt+33,by+t,'middle',C.mute,11);
+  const rows=[];for(let t=15;t<=100;t++){const [lo,hi]=bar(a,b,t),r=bk[t];if(r)s+=ln(X(t)+w*.3,Y(clamp(r.lo)),X(t)+w*.3,Y(clamp(r.hi)),C.book,Math.max(1.5,w*.36));s+=ln(X(t)+w*(r?.72:.5),Y(lo),X(t)+w*(r?.72:.5),Y(hi),C.shu,Math.max(1.3,w*.3));rows.push({lo,hi,y:by+t,b:r})}
+  const nw=new Date(),age=(nw-B)/31557600000;if(age>=15&&age<101)s+=ln(X(age),T,X(age),H-Bt,C.ink,1.2,'stroke-dasharray="4 3"')+tx(X(age)+(age>80?-4:4),T+12,'今',age>80?'end':'start',C.ink);
+  f.querySelector('svg').innerHTML=s;H1={L,w,rows};
+  $('n1').textContent=`${circ(k[0])}${a} と ${circ(k[1])}${b} の組。波の長さは ${+(2*fold(a)).toFixed(3)}年 と ${+(2*fold(b)).toFixed(3)}年。`+(lk.status==='ok'?'':' この組の図は原典に載っていないため、式の棒だけを描いています。');
+  $('tb1').innerHTML='<tr><th>年齢</th><th>始まりの年</th><th>式の最低</th><th>式の最高</th><th>原典の最低</th><th>原典の最高</th></tr>'+rows.map((r,i)=>`<tr><td>${i+15}</td><td>${r.y}</td><td>${r.lo.toFixed(0)}</td><td>${r.hi.toFixed(0)}</td><td>${r.b?r.b.lo.toFixed(0):'—'}</td><td>${r.b?r.b.hi.toFixed(0):'—'}</td></tr>`).join('')}
+  // 月ごと
+  {const f=$('f2'),W=f.clientWidth,H=f.clientHeight,d=D2[+$('dom2').value],y0=Math.round(+$('y0').value)||new Date().getFullYear(),L=38,R=12,T=12,Bt=38,w=(W-L-R)/35,rows=[];
+  for(let i=0;i<36;i++){const dt=new Date(y0,i,15,12),t=(dt-B)/31557600000;rows.push({t:`${dt.getFullYear()}年${dt.getMonth()+1}月`,m:dt.getMonth()+1,y:dt.getFullYear(),a:mwave(n[d[1]],t),b:mwave(n[d[2]],t),pre:t<0})}
+  if(rows[0].pre){f.querySelector('svg').innerHTML=tx(W/2,H/2,'生まれた後の年を入れてください','middle',C.ink,14);$('tb2').innerHTML='';H2=null}
+  else{const mx=25,X=i=>L+i*w,Y=v=>T+(1-(v+mx)/(2*mx))*(H-T-Bt);let s='';
+  for(const v of [-20,-10,0,10,20])s+=ln(L,Y(v),W-R,Y(v),v?C.rule:C.book,1)+tx(L-6,Y(v)+4,v>0?'+'+v:v,'end');
+  rows.forEach((r,i)=>{if(r.m===1)s+=ln(X(i),T,X(i),H-Bt,C.book,1)+tx(X(i)+3,H-Bt+33,r.y+'年','start');if(r.m%3===1)s+=tx(X(i)+(i?0:4),H-Bt+16,r.m+'月')});
+  for(const [q,c] of [['a',C.ai],['b',C.shu]])s+=`<polyline fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round" points="${rows.map((r,i)=>X(i).toFixed(1)+','+Y(r[q]).toFixed(1)).join(' ')}"/>`;
+  f.querySelector('svg').innerHTML=s;H2={L,w,rows};
+  $('tb2').innerHTML='<tr><th>年月</th><th>＊印</th><th>＋印</th></tr>'+rows.map(r=>`<tr><td>${r.t}</td><td>${r.a.toFixed(1)}</td><td>${r.b.toFixed(1)}</td></tr>`).join('')}
+  $('k1').textContent=`＊印 環境（${circ(d[1])}${n[d[1]]}）`;$('k2').textContent=`＋印 自分の力（${circ(d[2])}${n[d[2]]}）`}
+  // 比較図
+  for(const [id,q] of [['e1','w'],['e2','n']]){const f=$(id),W=f.clientWidth,H=f.clientHeight,e=EX[q],L=34,R=8,T=10,Bt=26,N=47,al=e.o.concat(e.f),lo=Math.floor(Math.min(...al)/10)*10,hi=Math.ceil(Math.max(...al)/10)*10,X=i=>L+i*(W-L-R)/(N-1),Y=v=>T+(hi-v)/(hi-lo)*(H-T-Bt);let s='';
+  for(let v=lo;v<=hi;v+=20)s+=ln(L,Y(v),W-R,Y(v),C.rule,1)+tx(L-5,Y(v)+4,v>0?'+'+v:v,'end');
+  [[0,'59年'],[11,'60年'],[23,'61年'],[35,'62年']].forEach(([i,t])=>s+=ln(X(i),T,X(i),H-Bt,C.rule,1)+tx(X(i)+2,H-8,t,'start'));
+  for(const [k,c] of [['o',C.book],['f',C.shu]])s+=`<polyline fill="none" stroke="${c}" stroke-width="${k==='o'?3:2}" stroke-linejoin="round" points="${e[k].map((v,i)=>X(i).toFixed(1)+','+Y(v).toFixed(1)).join(' ')}"/>`;
+  f.querySelector('svg').innerHTML=s}
+}
+const sync=()=>{$('ns').value=toN($('sei').value);$('ng').value=toN($('mei').value);draw()};
+['sei','mei'].forEach(i=>$(i).addEventListener('input',sync));
+['ns','ng','bd','dom','dom2','y0'].forEach(i=>$(i).addEventListener('input',draw));
+let tm;addEventListener('resize',()=>{clearTimeout(tm);tm=setTimeout(draw,120)});
+sync();
+})();
+</script>
+</body>
+</html>
